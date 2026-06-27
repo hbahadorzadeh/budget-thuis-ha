@@ -1,0 +1,11 @@
+{
+  "domain": "budget_thuis",
+  "name": "Budget Thuis",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/hbahadorzadeh/budget-thuis-ha",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/hbahadorzadeh/budget-thuis-ha/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

@@ -1,0 +1,24 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Budget Thuis",
+        "description": "Enter your Budget Thuis account details. The contract ID is discovered automatically; only fill it in if you want to force a specific contract.",
+        "data": {
+          "username": "Email address",
+          "password": "Password",
+          "contract_id": "Contract ID"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to Budget Thuis.",
+      "invalid_auth": "Invalid Budget Thuis credentials or contract ID.",
+      "unknown": "Unexpected error.",
+      "no_contract": "Could not find a Budget Thuis energy contract ID for this account."
+    },
+    "abort": {
+      "already_configured": "This contract ID is already configured."
+    }
+  }
+}
